@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>御玺法尔｜双合集拍摄效果预览（室内对谈 × 走出户外）</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --ink: #222823;
+      --muted: #5a645c;
+      --sage: #5c7d66;
+      --sage-soft: #eaf1ec;
+      --border: #e5e0d6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+      font-size: 17px;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 22px 16px 64px;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 22px;
+      margin-bottom: 24px;
+    }
+    .pill {
+      display: inline-block;
+      background: var(--sage-soft);
+      color: #2f543b;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 24px;
+      line-height: 1.35;
+    }
+    .sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.035);
+    }
+    .card-head {
+      margin-bottom: 12px;
+    }
+    .tag {
+      display: inline-block;
+      background: var(--sage);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+    }
+    .card h2 {
+      margin: 0;
+      font-size: 21px;
+    }
+    video {
+      width: 100%;
+      max-height: 620px;
+      border-radius: 14px;
+      background: #141815;
+      display: block;
+      margin: 14px 0;
+    }
+    .notes {
+      background: #faf8f3;
+      border: 1px solid #ece6da;
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 15px;
+      color: #3f4741;
+    }
+    .notes p { margin: 6px 0; }
+    .notes b { color: #2f543b; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 34px;
+    }
+    a { color: #2f543b; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="pill">严格按红兰老师选出的第一组 + 第二组生成 · 9:16 竖屏效果预览</div>
+      <h1>御玺法尔视频号｜双合集拍摄效果预览</h1>
+      <p class="sub">完全顺着红兰老师的原意——<strong>室内对谈合集</strong>与<strong>走出户外合集</strong>不冲突、分两条线并行做。这两段 9:16 竖屏效果样片（带缓推运镜、温暖配乐与白描字幕），用来直观预览咱们自己拍出来后的<strong>色调、光线、松弛感与画面气质</strong>。</p>
+    </header>
+
+    <div class="grid">
+      <section class="card">
+        <div class="card-head">
+          <span class="tag">合集一 · 对应原选片第一组</span>
+          <h2>《室内对谈合集》效果预览</h2>
+        </div>
+        <video controls playsinline webkit-playsinline x5-playsinline preload="metadata" src="./demos/demo_a_indoor.mp4"></video>
+        <div class="notes">
+          <p><b>画面感觉：</b>奶白窗纱柔光 + 浅豆绿灰泥墙 + 温润原木茶桌，不端着、不讲课。</p>
+          <p><b>拍摄核心：</b>45° 侧坐平视对面老友自然交谈，完全不死盯主镜头，配清茶特写与倾听微笑。</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <span class="tag">合集二 · 对应原选片第二组</span>
+          <h2>《走出户外合集》效果预览</h2>
+        </div>
+        <video controls playsinline webkit-playsinline x5-playsinline preload="metadata" src="./demos/demo_b_outdoor.mp4"></video>
+        <div class="notes">
+          <p><b>画面感觉：</b>晨光木门入园 + 自然草花石径 + 绿地木屋微风，清透有呼吸感。</p>
+          <p><b>拍摄核心：</b>跟拍推门走进自然、与同伴边走边聊轻触草木、行走中自然回眸浅笑。</p>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <p>御玺法尔视频号拍摄效果预览 · <a href="./index.html">查看原 11 种拍摄方式选片页</a></p>
+    </footer>
+  </div>
+</body>
+</html>
